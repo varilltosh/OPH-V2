@@ -1,4 +1,4 @@
-# oppa-humanoid
+# oppa-humanoid-ver.2
 # Video to Unitree G1 Dance: Motion Imitation Pipeline
 
 This project teaches a simulated **Unitree G1 humanoid robot** to imitate human dance movements from a reference video.
@@ -9,7 +9,9 @@ The entire process is organized into five main stages.
 
 ## The Big Picture: One Pipeline, Five Stages
 
-<img width="411" height="530" alt="image" src="https://github.com/user-attachments/assets/d0d1c9f4-c20f-40ad-a37f-16d26dfdaf2a" />
+<p align="center">
+  <img width="411" height="530" alt="image" src="https://github.com/user-attachments/assets/d0d1c9f4-c20f-40ad-a37f-16d26dfdaf2a" />
+</p>
 
 The pipeline follows five main stages:
 
