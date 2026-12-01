@@ -9,6 +9,8 @@ The entire process is organized into five main stages.
 
 ## The Big Picture: One Pipeline, Five Stages
 
+<img width="411" height="530" alt="image" src="https://github.com/user-attachments/assets/d0d1c9f4-c20f-40ad-a37f-16d26dfdaf2a" />
+
 The pipeline follows five main stages:
 
 1. **Video-to-Robot Motion:** Extract human movements from a dance video and convert them into the G1's 29 joint movements.
@@ -209,6 +211,8 @@ The evaluation focuses on two main measurements:
 These measurements help identify the strengths and weaknesses of the trained policy.
 
 ### 4. Video Visualization
+
+https://github.com/user-attachments/assets/dcde76cf-f57e-4e33-8e56-a8c3d2c2ad80
 
 To make the evaluation easier to understand, individual test runs are visualized using three side-by-side panels:
 
