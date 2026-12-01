@@ -1,4 +1,5 @@
 # oppa-humanoid-ver.2
+https://github.com/user-attachments/assets/dcde76cf-f57e-4e33-8e56-a8c3d2c2ad80
 # Video to Unitree G1 Dance: Motion Imitation Pipeline
 
 This project teaches a simulated **Unitree G1 humanoid robot** to imitate human dance movements from a reference video.
